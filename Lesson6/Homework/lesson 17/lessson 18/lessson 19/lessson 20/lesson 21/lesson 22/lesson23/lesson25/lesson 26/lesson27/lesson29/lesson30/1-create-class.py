@@ -1,8 +1,8 @@
 class dog:
     #constractor on python
-    def _init_(self, name, age):
+    def __init__(self, name, age):
         self.name = name
-        self. age = age
+        self.age = age
         
     def sit(self):
         print(f"{self.name} is sitting now!!! ")
